@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
 
                 <footer class="references">
-                    <p>This article is part of my engineering review. For more deep dives on distributed systems, AI architectures, and compiler internals, follow updates on <a href="https://kjain.fyi" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">kjain.fyi</a>.</p>
+                    <p>This article is part of my engineering review. For more deep dives on distributed systems, AI architectures, and compiler internals, follow updates on <a href="https://blogsfyi.kjain.fyi" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">blogsfyi.kjain.fyi</a>.</p>
                 </footer>
             </div>
         `;
