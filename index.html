@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Blogs | kjain.fyi</title>
+    <meta name="description" content="Personal tech blog of kjain.fyi covering AI, Data, and modern Tech Stacks.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="container nav-content">
+            <div class="logo">Kashish Jain <span class="domain-tag">kjain.fyi</span></div>
+            <nav>
+                <!-- Nav items if needed -->
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1 class="hero-title">Technical Deep Dives</h1>
+            <p class="hero-subtitle">Exploring the architecture of modern engineering & distributed systems.</p>
+        </section>
+
+        <section class="tabs-section">
+            <div class="tabs" id="categoryTabs">
+                <button class="tab-btn active" data-category="all">All Stories</button>
+                <button class="tab-btn" data-category="AI">AI</button>
+                <button class="tab-btn" data-category="Data">Data</button>
+                <button class="tab-btn" data-category="Tech Stack">Tech Stack</button>
+            </div>
+        </section>
+
+        <section class="blog-grid" id="blogGrid">
+            <!-- Blogs will be injected here by scripts.js -->
+            <div class="loader">Loading insights...</div>
+        </section>
+    </main>
+
+    <!-- Blog Detail Modal -->
+    <div id="blogModal" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 kjain.fyi. Built with passion and code.</p>
+        </div>
+    </footer>
+
+    <script src="data/blog1.js"></script>
+    <script src="data/blog2.js"></script>
+    <script src="data/blog4.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
